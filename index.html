@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Weatherly - Check current weather conditions, temperature, humidity and wind speed for any city.">
+
+    <title>Weatherly - Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+            <h1>🌤️ Weatherly</h1>
+            <p>Your Personal Weather Dashboard</p>
+        </header>
+
+        <main>
+
+            <!-- SEARCH SECTION -->
+            <section class="search-section">
+
+                <h2>Check the Weather</h2>
+
+                <form id="searchForm">
+
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Enter city name..."
+                        autocomplete="off"
+                        aria-label="Enter city name"
+                        required
+                    >
+
+                    <button type="submit" id="searchBtn">
+                        Search
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- MESSAGE SECTION -->
+            <p id="message" role="status" aria-live="polite"></p>
+
+
+            <!-- WEATHER DISPLAY SECTION -->
+            <section
+                id="weatherDisplay"
+                class="weather-card hidden"
+                aria-live="polite"
+            >
+
+                <h2 id="cityName">City Name</h2>
+
+                <!-- WEATHER ICON -->
+                <div
+                    class="weather-icon"
+                    id="weatherIcon"
+                    aria-hidden="true"
+                >
+                    🌤️
+                </div>
+
+                <!-- TEMPERATURE -->
+                <h1 id="temperature">--°C</h1>
+
+                <!-- WEATHER DESCRIPTION -->
+                <p id="description">Weather Condition</p>
+
+
+                <!-- WEATHER DETAILS -->
+                <div class="weather-details">
+
+                    <!-- HUMIDITY -->
+                    <div class="detail-box">
+
+                        <span aria-hidden="true">💧</span>
+
+                        <h3 id="humidity">--%</h3>
+
+                        <p>Humidity</p>
+
+                    </div>
+
+
+                    <!-- WIND SPEED -->
+                    <div class="detail-box">
+
+                        <span aria-hidden="true">💨</span>
+
+                        <h3 id="windSpeed">-- km/h</h3>
+
+                        <p>Wind Speed</p>
+
+                    </div>
+
+
+                    <!-- FEELS LIKE -->
+                    <div class="detail-box">
+
+                        <span aria-hidden="true">🌡️</span>
+
+                        <h3 id="feelsLike">--°C</h3>
+
+                        <p>Feels Like</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LAST UPDATED TIME -->
+                <p id="lastUpdated" class="last-updated">
+                    Last updated: Waiting for weather data...
+                </p>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>Weatherly © 2026 | Powered by Open-Meteo</p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
